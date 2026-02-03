@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="="en>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Innovators Club Fest 2019</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+  
+    <body>
+    
+      <!--Header-->
+      <header>
+        <h1>Innovators Club Fest 2019</h1>
+        <p>Organised by VIIT CODE's Club</p>
+      </header>
+
+      <!--Navigation-->
+      <nav>
+         <a href="#about">About</a>
+         <a href="#schedule">Schedule</a>
+         <a href="#speakers">Speakers</a>
+         <a href="#contact">Contact Us</a>
+      </nav>
+
+      <!--About Section-->
+      <section id="about">
+        <h2>About the Event</h2>
+        <p>Innovators Club Fest 2019 is a dynamic annual event celebrating creativity, 
+            innovation, competitions, expert talks, and campus talent.
+             Join  us for a fun, inspiring and energetic day!
+        </p>
+      </section>
+
+      <!--Schedule Section-->
+      <section id="schedule">
+        <h2>Event Schedule</h2>
+
+         <table>
+            <tr>
+                <th>Time</th>
+                <th>Activity</th>
+                <th>Venue</th>
+            </tr>
+            <tr>
+                <td>09:00 AM</td>
+                <td>Opening Ceremony</td>
+                <td>Main Auditorium Comp Building</td>
+            </tr>
+            <tr>
+                <td>10:00 AM</td>
+                <td>Innovation Expo</td>
+                <td>Exhibition Hall Comp Building</td>
+            </tr>
+            <tr>
+                <td>12:00 PM</td>
+                <td>Tech Quiz</td>
+                <td>B-4 Hall Comp Building</td>
+            </tr>
+            <tr>
+                <td>02:00 PM</td>
+                <td>Guest Talk & Prize Distribution</td>
+                <td>Seminar Hall Comp Building</td>
+            </tr>
+         </table>
+      </section>
+
+     <!--Guest Section-->
+     <section id="speakers">
+        <h2>Special Guests</h2>
+        <ul>
+            <li><strong>Dr.Kirti Sharma</strong>: Robotics Researcher</li>
+            <li><strong>Mr.Soham Patil</strong>: Tech Startup Mentor</li>
+            <li><strong>Ms.Deepika Kumar</strong>: Full Stack Developer</li>
+        </ul>
+     </section>
+
+     <!--Contact Us section-->
+     <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <label>Name</label>
+            <input type="text"
+             placeholder="Enter your name" 
+             minlength="3"
+             required
+             >
+
+            <label>Email</label>
+            <input type="email"
+             placeholder="Enter your mail id" 
+             required
+             >
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your contact No."
+             pattern="[0-9]{10}"
+             maxlength="10"
+             minlength="10"
+             required
+             >
+
+            <label>Message</label>
+            <textarea rows="5"
+             placeholder="Type your message" 
+             required
+             ></textarea>
+
+            <button type=""submit>Submit</button>
+        </form>
+             <!--Sucess Message(Inline styling)-->
+     <p id="successMsg" style="display:none; color:green; font-weight:bold; margin-top:20px;">
+        Your Message has been submitted successfully!
+    </p>
+     </section>
+  
+
+  <!--Script to show the success message-->
+   <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+        e.preventDefault(); 
+        
+        document.getElementById("successMsg").style.display = "block";
+
+        document.getElementById("contactForm").reset();
+
+        setTimeout(() => {
+            document.getElementById("successMsg").style.display ="none";
+        },3000);
+    });
+   </script>
+
+    </body>
+
+</html>
